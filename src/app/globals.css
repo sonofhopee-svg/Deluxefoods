@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  /* DELUXE FOODS brand palette */
+  --color-charcoal: #20201d;
+  --color-coal: #181815;
+  --color-brown: #a98770;
+  --color-brown-dark: #8f705c;
+  --color-beige: #e7d7c7;
+  --color-cream: #f8f6f1;
+  --color-ink: #292622;
+  --color-muted: #6f675d;
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jost), "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+  ::selection {
+    background: var(--color-brown);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brown);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-12;
+  }
+
+  /* Caverta-style flanking-dash eyebrow */
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.38em] text-brown;
+  }
+  .eyebrow::before,
+  .eyebrow::after {
+    content: "";
+    @apply block h-px w-9 bg-brown/60;
+  }
+  .eyebrow-plain::before,
+  .eyebrow-plain::after {
+    display: none;
+  }
+
+  .btn-fill {
+    @apply inline-flex items-center justify-center gap-2.5 bg-brown px-8 py-3.5 text-[11.5px] font-semibold uppercase tracking-[0.28em] text-white transition-colors duration-300 hover:bg-brown-dark;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2.5 border border-white/70 px-8 py-3.5 text-[11.5px] font-semibold uppercase tracking-[0.28em] text-white transition-colors duration-300 hover:border-white hover:bg-white hover:text-charcoal;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2.5 border border-ink/50 px-8 py-3.5 text-[11.5px] font-semibold uppercase tracking-[0.28em] text-ink transition-colors duration-300 hover:border-ink hover:bg-charcoal hover:text-cream;
+  }
+  .btn-brown-ghost {
+    @apply inline-flex items-center justify-center gap-2.5 border border-brown px-8 py-3.5 text-[11.5px] font-semibold uppercase tracking-[0.28em] text-brown transition-colors duration-300 hover:bg-brown hover:text-white;
+  }
+
+  .input-field {
+    @apply w-full border border-ink/15 bg-white px-4 py-3 text-[15px] text-ink transition-colors placeholder:text-ink/35 focus:border-brown focus:outline-none;
+  }
+  .label-field {
+    @apply mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-ink/70;
+  }
+  .dashed-rule {
+    @apply border-0 border-b border-dashed border-ink/20;
+  }
+
+  .link-underline {
+    @apply relative text-brown after:absolute after:-bottom-1 after:left-0 after:h-px after:w-0 after:bg-brown after:transition-all hover:after:w-full;
+  }
+}
+
+@layer utilities {
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .text-shadow-hero {
+    text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+  }
+}

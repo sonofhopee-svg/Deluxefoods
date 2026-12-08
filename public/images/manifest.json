@@ -1,0 +1,506 @@
+{
+ "catering_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/13cb936be272.jpg",
+  "w": 4032,
+  "h": 3024,
+  "source": "Goodness Graze",
+  "bytes": 1630733
+ },
+ "catering_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5d575cd21a1c.jpg",
+  "w": 2560,
+  "h": 1792,
+  "source": "Carmen's Catering",
+  "bytes": 655721
+ },
+ "catering_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/332cc6d51fd9.jpg",
+  "w": 1946,
+  "h": 1946,
+  "source": "OnlyOneStopShop",
+  "bytes": 636285
+ },
+ "chef_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c99756009438.jpeg",
+  "w": 5464,
+  "h": 8192,
+  "source": "Pexels",
+  "bytes": 3205549
+ },
+ "chef_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3e67b3cbacaa.jpg",
+  "w": 1500,
+  "h": 1500,
+  "source": "Amazon",
+  "bytes": 160644
+ },
+ "chef_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2a6b68c9d3ff.jpg",
+  "w": 1620,
+  "h": 1214,
+  "source": "Atlantic Fields",
+  "bytes": 207367
+ },
+ "delivery_bike_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a75afc58fb20.jpg",
+  "w": 4096,
+  "h": 2730,
+  "source": "South China Morning Post",
+  "bytes": 1855995
+ },
+ "delivery_bike_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7ef045dba964.png",
+  "w": 4000,
+  "h": 2500,
+  "source": "Bolt",
+  "bytes": 3938951
+ },
+ "delivery_bike_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b939e1df7250.jpg",
+  "w": 1600,
+  "h": 1181,
+  "source": "Dreamstime",
+  "bytes": 188214
+ },
+ "dessert_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a6dbc4693617.jpg",
+  "w": 3687,
+  "h": 2765,
+  "source": "Bon Appetit",
+  "bytes": 1246533
+ },
+ "dessert_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/57691ad63684.jpg",
+  "w": 1800,
+  "h": 1801,
+  "source": "NYT Cooking - The New York Times",
+  "bytes": 690111
+ },
+ "dessert_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8bdc8b177a3f.jpg",
+  "w": 1200,
+  "h": 1200,
+  "source": "Baked By An Introvert",
+  "bytes": 32636
+ },
+ "drinks_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/290680b25f1b.jpg",
+  "w": 6144,
+  "h": 8192,
+  "source": "Cuboh",
+  "bytes": 2328616
+ },
+ "drinks_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/060af465a5c7.png",
+  "w": 1825,
+  "h": 2738,
+  "source": "Pexels",
+  "bytes": 363242
+ },
+ "drinks_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/44e0f7abd17e.jpg",
+  "w": 1254,
+  "h": 1254,
+  "source": "Amazon.com",
+  "bytes": 149730
+ },
+ "frozen_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c7f177d12009.png",
+  "w": 2688,
+  "h": 1512,
+  "source": "DoorDash",
+  "bytes": 1205941
+ },
+ "frozen_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2e754c8be300.jpg",
+  "w": 1440,
+  "h": 1920,
+  "source": "Lemon8 App",
+  "bytes": 413105
+ },
+ "frozen_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/3f6945c7b4bc.jpg",
+  "w": 1500,
+  "h": 1500,
+  "source": "Price Rite",
+  "bytes": 238704
+ },
+ "grocery_bag_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ded3c21f2d04.jpg",
+  "w": 7695,
+  "h": 4738,
+  "source": "LCGC International",
+  "bytes": 5747669
+ },
+ "grocery_bag_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/bf89bc6d31e8.jpg",
+  "w": 5665,
+  "h": 3777,
+  "source": "The Dispatch",
+  "bytes": 4343356
+ },
+ "grocery_bag_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/90fd43668d57.jpg",
+  "w": 4130,
+  "h": 3530,
+  "source": "CNET",
+  "bytes": 1989117
+ },
+ "hero_dish_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7a67fdec27e5.jpg",
+  "w": 1600,
+  "h": 1161,
+  "source": "Dreamstime",
+  "bytes": 94273
+ },
+ "hero_dish_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/35dd761f2fbb.jpg",
+  "w": 1600,
+  "h": 1004,
+  "source": "Dreamstime",
+  "bytes": 112249
+ },
+ "hero_dish_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/fc4d98088087.jpg",
+  "w": 1600,
+  "h": 987,
+  "source": "Dreamstime",
+  "bytes": 247892
+ },
+ "interior_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/24638735730d.jpeg",
+  "w": 3072,
+  "h": 4608,
+  "source": "Pexels",
+  "bytes": 1716187
+ },
+ "interior_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/b1ccfeb345f5.jpeg",
+  "w": 3024,
+  "h": 4032,
+  "source": "Pexels",
+  "bytes": 1526446
+ },
+ "interior_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/cdca6a26aca1.jpg",
+  "w": 2000,
+  "h": 3000,
+  "source": "House Beautiful",
+  "bytes": 823274
+ },
+ "jollof_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c8a2c88b5b90.jpg",
+  "w": 2268,
+  "h": 2285,
+  "source": "Notorious Foodie - Substack",
+  "bytes": 654105
+ },
+ "jollof_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/27ee5b2c58dc.jpg",
+  "w": 1456,
+  "h": 1456,
+  "source": "Big Bold Flavours - Substack",
+  "bytes": 524334
+ },
+ "jollof_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9a9d604fe612.jpg",
+  "w": 1600,
+  "h": 987,
+  "source": "Dreamstime",
+  "bytes": 217498
+ },
+ "oil_bottle_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0dcf6a0ffc99.jpg",
+  "w": 1777,
+  "h": 3257,
+  "source": "Reddit",
+  "bytes": 399670
+ },
+ "oil_bottle_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a8e5a9ca6d04.jpg",
+  "w": 1600,
+  "h": 1690,
+  "source": "Dreamstime",
+  "bytes": 110862
+ },
+ "oil_bottle_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/c073a943d860.jpg",
+  "w": 1500,
+  "h": 1500,
+  "source": "GoSupps.com",
+  "bytes": 168179
+ },
+ "party_tray_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/def021016522.jpg",
+  "w": 2560,
+  "h": 2560,
+  "source": "Stock Your Home",
+  "bytes": 297236
+ },
+ "party_tray_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/04f7c3de2e48.jpeg",
+  "w": 2000,
+  "h": 2000,
+  "source": "Walmart",
+  "bytes": 535686
+ },
+ "party_tray_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/dd0b2bb4f0d5.jpg",
+  "w": 1600,
+  "h": 1600,
+  "source": "Amazon.com",
+  "bytes": 232725
+ },
+ "pasta_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/99c3eeed8e84.jpg",
+  "w": 1245,
+  "h": 1690,
+  "source": "Dreamstime",
+  "bytes": 136185
+ },
+ "pasta_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/96344ef382b4.jpg",
+  "w": 1200,
+  "h": 1200,
+  "source": "Taste of Home",
+  "bytes": 226449
+ },
+ "pasta_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e096ed57ed95.jpg",
+  "w": 960,
+  "h": 1402,
+  "source": "Bite by Michelle",
+  "bytes": 232733
+ },
+ "rice_bag_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/716d614020a4.jpg",
+  "w": 1500,
+  "h": 1500,
+  "source": "Fairway Market",
+  "bytes": 170231
+ },
+ "rice_bag_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a0f36aa9525b.png",
+  "w": 1420,
+  "h": 1420,
+  "source": "Goya Foods",
+  "bytes": 525934
+ },
+ "rice_bag_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/aa0bbb5a3033.jpg",
+  "w": 1280,
+  "h": 1280,
+  "source": "McCormick",
+  "bytes": 135038
+ },
+ "seafood_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0cfac93bebc9.jpg",
+  "w": 1980,
+  "h": 1333,
+  "source": "Eater LA",
+  "bytes": 457128
+ },
+ "seafood_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/26d9e39cecc0.jpg",
+  "w": 1774,
+  "h": 1200,
+  "source": "Dinner, then Dessert",
+  "bytes": 501811
+ },
+ "seafood_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/44aed23c682d.jpg",
+  "w": 1500,
+  "h": 1101,
+  "source": "Shutterstock",
+  "bytes": 457370
+ },
+ "soup_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/a94d5fc2c30f.jpg",
+  "w": 2531,
+  "h": 2531,
+  "source": "Bon Appetit",
+  "bytes": 908762
+ },
+ "soup_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8e5e66420e0a.jpg",
+  "w": 1707,
+  "h": 2560,
+  "source": "Hungry Huy",
+  "bytes": 457979
+ },
+ "soup_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1fd1ca400c20.jpg",
+  "w": 1740,
+  "h": 2478,
+  "source": "Love and Lemons",
+  "bytes": 502388
+ },
+ "spices_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/62291ac40dd2.webp",
+  "w": 1946,
+  "h": 1946,
+  "source": "NY Spice Shop",
+  "bytes": 673498
+ },
+ "spices_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/907780e70b01.png",
+  "w": 1200,
+  "h": 1200,
+  "source": "Nkosi Agro",
+  "bytes": 389479
+ },
+ "spices_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/8c064a4ecfc9.jpg",
+  "w": 878,
+  "h": 1319,
+  "source": "The Daring Gourmet",
+  "bytes": 94177
+ },
+ "steak_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/156c8bbd713e.jpg",
+  "w": 4343,
+  "h": 4343,
+  "source": "Bon Appetit",
+  "bytes": 5289365
+ },
+ "steak_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9f3b3812f55d.jpg",
+  "w": 3895,
+  "h": 2921,
+  "source": "Epicurious",
+  "bytes": 992041
+ },
+ "steak_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/279447b7cad4.webp",
+  "w": 3000,
+  "h": 3000,
+  "source": "Allen Brothers",
+  "bytes": 821707
+ },
+ "suya_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/e07b6baa273d.jpg",
+  "w": 2560,
+  "h": 2376,
+  "source": "Chef Darin Sehnert",
+  "bytes": 713504
+ },
+ "suya_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d435d7518a4d.jpg",
+  "w": 2560,
+  "h": 1920,
+  "source": "Chef Darin Sehnert",
+  "bytes": 1052166
+ },
+ "suya_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7285930ce40e.jpg",
+  "w": 1920,
+  "h": 2560,
+  "source": "Simply Oby",
+  "bytes": 522938
+ },
+ "table_spread_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/7f9f2402c7d7.jpg",
+  "w": 6048,
+  "h": 4024,
+  "source": "The Infatuation",
+  "bytes": 2772277
+ },
+ "table_spread_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/6eb9e019f301.jpg",
+  "w": 2560,
+  "h": 1440,
+  "source": "Epicurious",
+  "bytes": 754467
+ },
+ "table_spread_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ea7505f99f1a.jpg",
+  "w": 1366,
+  "h": 2048,
+  "source": "NYT Cooking - The New York Times",
+  "bytes": 368499
+ },
+ "team_chef_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/ebe4a04a4ed7.jpg",
+  "w": 2136,
+  "h": 2267,
+  "source": "The Mercury News",
+  "bytes": 952638
+ },
+ "team_chef_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/2fc16f2c617f.jpg",
+  "w": 1600,
+  "h": 1201,
+  "source": "Dreamstime",
+  "bytes": 149851
+ },
+ "team_chef_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/740c51969314.jpg",
+  "w": 1600,
+  "h": 1200,
+  "source": "YAY Images",
+  "bytes": 71057
+ },
+ "tomato_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/d15f08bb8762.jpg",
+  "w": 3000,
+  "h": 3000,
+  "source": "Contadina",
+  "bytes": 1427311
+ },
+ "tomato_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/da97af32c6a3.jpg",
+  "w": 1600,
+  "h": 1600,
+  "source": "Gotham Steel",
+  "bytes": 218083
+ },
+ "tomato_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/5c967ba9cf33.jpg",
+  "w": 1112,
+  "h": 1424,
+  "source": "eBay",
+  "bytes": 104740
+ },
+ "van_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/0ced21c592ac.jpg",
+  "w": 3024,
+  "h": 4032,
+  "source": "Reddit",
+  "bytes": 1608225
+ },
+ "van_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/91483efed52f.jpg",
+  "w": 3024,
+  "h": 4032,
+  "source": "Reddit",
+  "bytes": 1201602
+ },
+ "van_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/579f8650811f.jpg",
+  "w": 1920,
+  "h": 1080,
+  "source": "Amazon News",
+  "bytes": 772598
+ },
+ "waiter_1.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/1e616ab1f8e0.jpg",
+  "w": 1600,
+  "h": 1690,
+  "source": "Dreamstime",
+  "bytes": 126182
+ },
+ "waiter_2.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/35894621674e.jpg",
+  "w": 1600,
+  "h": 1081,
+  "source": "YAY Images",
+  "bytes": 82995
+ },
+ "waiter_3.jpg": {
+  "url": "https://z-cdn.chatglm.cn/image-search-mcp/images-ppt/9e6a7ac48485.jpg",
+  "w": 1600,
+  "h": 901,
+  "source": "Tasting Table",
+  "bytes": 156037
+ }
+}
